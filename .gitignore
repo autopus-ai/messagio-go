@@ -1,0 +1,19 @@
+# Build output and dependency caches of every Messagio SDK toolchain.
+node_modules/
+dist/
+build/
+target/
+.gradle/
+local.properties
+.dart_tool/
+.packages
+pubspec.lock
+vendor/
+__pycache__/
+*.egg-info/
+.build/
+.swiftpm/
+bin/
+obj/
+*.gem
+*.tgz
