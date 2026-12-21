@@ -84,7 +84,7 @@ its raw JSON with `As<Member>` / `<Union>From<Member>`). Methods take the path v
 operation takes one, an idempotency key: required for "idempotency key" rows, optional (`""`
 generates one) for "optional idempotency key" rows.
 
-409 operations from the Messagio OpenAPI specification.
+411 operations from the Messagio OpenAPI specification.
 
 | Go method | Service | Method and path | Origin | Notes |
 |---|---|---|---|---|
@@ -302,6 +302,7 @@ generates one) for "optional idempotency key" rows.
 | CancelRCSMessage | `Messages()` | POST /v1/workspaces/{workspace_id}/rcs/messages/{message_id}/cancel | public | idempotency key, 202 hold |
 | CancelRCSMessageGroup | `Messages()` | POST /v1/workspaces/{workspace_id}/rcs/message-groups/{group_id}/cancel | public | idempotency key, 202 hold |
 | CreateAudienceSnapshot | `Messages()` | POST /v1/workspaces/{workspace_id}/audience-snapshots | public | - |
+| CreateBatch | `Messages()` | POST /v1/workspaces/{workspace_id}/message-batches | public | idempotency key, 202 hold |
 | CreateKakaoAlimtalkMessage | `Messages()` | POST /v1/workspaces/{workspace_id}/kakao/alimtalk/messages | public | idempotency key, 202 hold |
 | CreateKakaoAlimtalkMessageGroup | `Messages()` | POST /v1/workspaces/{workspace_id}/kakao/alimtalk/message-groups | public | idempotency key, 202 hold |
 | CreateKakaoBrandMessage | `Messages()` | POST /v1/workspaces/{workspace_id}/kakao/brand-messages | public | idempotency key, 202 hold |
@@ -319,6 +320,7 @@ generates one) for "optional idempotency key" rows.
 | DispatchNowKakaoSendGroup | `Messages()` | POST /v1/workspaces/{workspace_id}/kakao/send-groups/{group_id}/dispatch-now | public | 202 hold |
 | EstimateMessageGroup | `Messages()` | POST /v1/workspaces/{workspace_id}/message-estimates | public | - |
 | ExportMessages | `Messages()` | GET /v1/messages/export | P5 | - |
+| GetBatch | `Messages()` | GET /v1/workspaces/{workspace_id}/message-batches/{batch_id} | public | - |
 | GetKakaoAlimtalkMessage | `Messages()` | GET /v1/workspaces/{workspace_id}/kakao/alimtalk/messages/{message_id} | public | - |
 | GetKakaoAlimtalkMessageGroup | `Messages()` | GET /v1/workspaces/{workspace_id}/kakao/alimtalk/message-groups/{group_id} | public | - |
 | GetKakaoBrandMessage | `Messages()` | GET /v1/workspaces/{workspace_id}/kakao/brand-messages/{message_id} | public | - |
